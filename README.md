@@ -51,6 +51,31 @@ As a risk analyst, I want to identify fraudulent transactions in real-time so th
 | dim_paises | 1 row per country | Supporting dimension |
 | dim_categorias | 1 row per category | Supporting dimension |
 
+#### Outputs
+A single table with 150000 rows, and 20 columns containing the data needed for train a model to detect fraud. Table name: abt_fraude
+
+
+#### Challenges
+- identify which features are most important for detecting fraud
+- identify pks/fks between tables
+- the data has 150200 rows, check why there are 200 extra rows
+- find out what are the 20 columns in the output table
+
+#### Analysis
+The data should be analysed and a plan should be created to make fraud detection more effective.
+
+#### Acceptance Criteria
+- The output table has 150000 rows and 20 columns
+- The output table has the correct data types
+- The output table has the correct data values
+- 01_abt.sql — recreates abt_fraude reproducibly (returns 150,000 rows).
+- 02_analises.sql — dataset exploration and fraud KPIs.
+- Window functions — sequences, behavior changes, and temporal anomalies.
+- 03_views.sql — analytical views for recurring consumption.
+- README with context, decisions, and 3–5 fraud findings.
+
+
+
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
