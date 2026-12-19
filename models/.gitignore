@@ -1,0 +1,14 @@
+# Trained model artifacts
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+
+# Keep the folder structure
+!.gitkeep
