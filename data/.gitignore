@@ -1,0 +1,12 @@
+# Raw and processed datasets
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep the folder structure
+!.gitkeep

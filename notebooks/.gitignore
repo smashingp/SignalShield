@@ -1,0 +1,11 @@
+# Notebook artifacts
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Training checkpoints
+checkpoints/
+*.ckpt
+*.safetensors
+
+# Keep the folder structure
+!.gitkeep
